@@ -1,63 +1,63 @@
 # 可用节点清单
-> 自动生成 2026-11-25 12:05
-> 多源聚合 11 个公开源，实测可用 1228 个（26.3%）
+> 自动生成 2026-11-26 12:05
+> 多源聚合 11 个公开源，实测可用 1165 个（24.9%）
 
 ## 各源贡献
 
 | 源 | 解析节点数 |
 |---|---|
-| barry-far | 8685 |
-| ishalumi | 2132 |
+| barry-far | 8650 |
+| ishalumi | 1889 |
 | xingchaoet | 1756 |
 | Au1rxx | 1754 |
-| peasoft | 324 |
+| free18 | 365 |
+| peasoft | 329 |
 | ts-sf | 201 |
-| free18 | 166 |
 | wanghaisheng | 141 |
-| snakem982 | 53 |
-| Ruk1ng001 | 42 |
-| free-nodes | 23 |
+| snakem982 | 61 |
+| Ruk1ng001 | 26 |
+| free-nodes | 18 |
 
 ## 可用协议分布
 
 | 协议 | 数量 |
 |---|---|
-| vless | 883 |
-| trojan | 134 |
-| http | 63 |
-| socks | 56 |
-| shadowsocks | 32 |
-| socks5 | 24 |
-| vmess | 15 |
-| hysteria2 | 13 |
-| anytls | 8 |
+| vless | 844 |
+| trojan | 127 |
+| http | 60 |
+| socks | 49 |
+| shadowsocks | 36 |
+| vmess | 16 |
+| hysteria2 | 12 |
+| socks5 | 11 |
+| anytls | 10 |
 
 ## 延迟分位
 
-- 中位数: 217 ms
-- p90: 354 ms
+- 中位数: 230 ms
+- p90: 362 ms
 
 ## 最快 20 个
 
 | # | 协议 | 服务器 | 端口 | 延迟 |
 |---|---|---|---|---|
-| 1 | socks5 | 43.133.21.24 | 3001 | 35 ms |
-| 2 | trojan | 18.65.190.65 | 443 | 38 ms |
-| 3 | vless | 116.213.43.43 | 11107 | 38 ms |
-| 4 | vless | 116.213.43.43 | 11103 | 41 ms |
-| 5 | socks | 8.209.236.192 | 1080 | 41 ms |
-| 6 | trojan | 149.104.29.121 | 443 | 41 ms |
-| 7 | anytls | er8u54dh.df6h451rh.xin | 443 | 48 ms |
-| 8 | trojan | sclass-01.catcat321.com | 20103 | 49 ms |
-| 9 | socks | 183.106.215.208 | 1080 | 59 ms |
-| 10 | vless | free.fugui.lol | 51283 | 61 ms |
-| 11 | http | 101.79.22.162 | 80 | 69 ms |
-| 12 | vless | 59.125.69.19 | 443 | 70 ms |
-| 13 | trojan | sclass-b1.catcat321.com | 20051 | 70 ms |
-| 14 | trojan | sclass-b1.catcat321.com | 20028 | 70 ms |
-| 15 | vless | 18.138.34.221 | 443 | 71 ms |
-| 16 | vless | 3.0.111.82 | 12972 | 74 ms |
-| 17 | shadowsocks | 54.254.129.246 | 443 | 75 ms |
-| 18 | vless | 151.241.128.146 | 4430 | 76 ms |
-| 19 | vless | 3.0.111.82 | 17623 | 80 ms |
-| 20 | vless | 3.0.111.82 | 10574 | 80 ms |
+| 1 | vless | d1lruvm1fs0rkb.cloudfront.net | 443 | 36 ms |
+| 2 | socks5 | 59.11.209.162 | 1080 | 36 ms |
+| 3 | vless | 124.156.182.132 | 443 | 37 ms |
+| 4 | socks | 59.11.209.162 | 1080 | 39 ms |
+| 5 | vless | 43.161.225.44 | 443 | 40 ms |
+| 6 | vless | 103.30.77.94 | 8443 | 40 ms |
+| 7 | vless | 116.213.43.43 | 11107 | 44 ms |
+| 8 | trojan | sclass-01.catcat321.com | 20103 | 45 ms |
+| 9 | shadowsocks | 260323.1.0.l3.unclemanco.com | 9063 | 46 ms |
+| 10 | trojan | hkdy1.mateflora.com | 443 | 47 ms |
+| 11 | trojan | sclass-01.catcat321.com | 20173 | 48 ms |
+| 12 | socks5 | 218.52.200.62 | 1080 | 52 ms |
+| 13 | anytls | theme.lovehk.xyz | 443 | 55 ms |
+| 14 | anytls | rtifgjdr.df6h451rh.xin | 443 | 66 ms |
+| 15 | hysteria2 | vpn-sg-001.fastervpn.world | 443 | 69 ms |
+| 16 | trojan | 18.139.54.235 | 443 | 71 ms |
+| 17 | trojan | sclass-b1.catcat321.com | 20028 | 72 ms |
+| 18 | vless | 3.0.111.82 | 10574 | 74 ms |
+| 19 | anytls | site.ddddd.site | 36031 | 74 ms |
+| 20 | anytls | site.ddddd.site | 36038 | 74 ms |
