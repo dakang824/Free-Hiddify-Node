@@ -1,63 +1,59 @@
 # 可用节点清单
-> 自动生成 2026-11-27 12:04
-> 多源聚合 11 个公开源，实测可用 832 个（17.8%）
+> 自动生成 2026-11-28 13:21
+> 多源聚合 11 个公开源，实测可用 128 个（2.7%）
 
 ## 各源贡献
 
 | 源 | 解析节点数 |
 |---|---|
-| barry-far | 9008 |
-| xingchaoet | 1756 |
-| Au1rxx | 1754 |
-| ishalumi | 1591 |
-| peasoft | 335 |
-| free18 | 207 |
-| ts-sf | 201 |
+| ts-sf | 175 |
+| ishalumi | 168 |
 | wanghaisheng | 141 |
-| snakem982 | 33 |
-| Ruk1ng001 | 31 |
-| free-nodes | 27 |
+| Ruk1ng001 | 33 |
+| free-nodes | 19 |
+| free18 | 10 |
+| barry-far | 8 |
+| peasoft | 5 |
+| snakem982 | 1 |
+| Au1rxx | 0 |
+| xingchaoet | 0 |
 
 ## 可用协议分布
 
 | 协议 | 数量 |
 |---|---|
-| vless | 558 |
-| trojan | 78 |
-| socks | 57 |
-| http | 54 |
-| shadowsocks | 42 |
-| socks5 | 12 |
-| vmess | 12 |
-| hysteria2 | 10 |
-| anytls | 9 |
+| vless | 74 |
+| http | 19 |
+| trojan | 15 |
+| shadowsocks | 12 |
+| socks | 8 |
 
 ## 延迟分位
 
-- 中位数: 227 ms
-- p90: 367 ms
+- 中位数: 298 ms
+- p90: 1202 ms
 
 ## 最快 20 个
 
 | # | 协议 | 服务器 | 端口 | 延迟 |
 |---|---|---|---|---|
-| 1 | vless | d1lruvm1fs0rkb.cloudfront.net | 443 | 38 ms |
-| 2 | vless | 116.213.43.43 | 11102 | 39 ms |
-| 3 | socks | 43.133.21.24 | 3001 | 40 ms |
-| 4 | vless | 116.213.43.43 | 11103 | 40 ms |
-| 5 | vless | 116.213.43.43 | 11106 | 41 ms |
-| 6 | trojan | sclass-01.catcat321.com | 20087 | 45 ms |
-| 7 | socks | 183.106.215.208 | 1080 | 46 ms |
-| 8 | trojan | sclass-01.catcat321.com | 20006 | 47 ms |
-| 9 | trojan | sclass-01.catcat321.com | 20047 | 47 ms |
-| 10 | socks | 59.11.209.162 | 1080 | 48 ms |
-| 11 | anytls | rtifgjdr.df6h451rh.xin | 443 | 62 ms |
-| 12 | anytls | media.gosthk.site | 57180 | 65 ms |
-| 13 | shadowsocks | 038b7750485a79a0.lebufflonfermegroup.us | 40012 | 69 ms |
-| 14 | vless | 59.125.69.19 | 443 | 70 ms |
-| 15 | anytls | dddz-1-x.473221.xyz | 43120 | 71 ms |
-| 16 | vless | 3.0.111.82 | 17623 | 73 ms |
-| 17 | vless | 3.0.111.82 | 12972 | 76 ms |
-| 18 | vless | dddz-1-x.473221.xyz | 43113 | 76 ms |
-| 19 | shadowsocks | 038b7750485a79a0.lebufflonfermegroup.us | 35190 | 77 ms |
-| 20 | shadowsocks | 038b7750485a79a0.lebufflonfermegroup.us | 22069 | 79 ms |
+| 1 | vless | 172.64.159.64 | 80 | 103 ms |
+| 2 | vless | 172.64.153.235 | 8443 | 110 ms |
+| 3 | vless | 162.159.45.207 | 80 | 112 ms |
+| 4 | shadowsocks | waic.pro.main.sys-metric-report.com | 28014 | 112 ms |
+| 5 | vless | 172.64.150.43 | 2052 | 113 ms |
+| 6 | http | fan.571589.xyz | 443 | 118 ms |
+| 7 | vless | 172.64.149.54 | 443 | 132 ms |
+| 8 | vless | 104.18.32.47 | 2053 | 133 ms |
+| 9 | socks | 87.84.49.245 | 62000 | 152 ms |
+| 10 | trojan | 185.18.250.252 | 443 | 171 ms |
+| 11 | vless | 104.16.171.121 | 80 | 178 ms |
+| 12 | trojan | 104.19.229.21 | 443 | 179 ms |
+| 13 | vless | 104.16.63.239 | 80 | 188 ms |
+| 14 | http | fan.365747.xyz | 443 | 192 ms |
+| 15 | vless | 172.66.40.99 | 2083 | 192 ms |
+| 16 | vless | 104.18.16.56 | 80 | 193 ms |
+| 17 | vless | 104.18.13.149 | 443 | 193 ms |
+| 18 | vless | 104.17.72.206 | 443 | 193 ms |
+| 19 | vless | 107.172.214.195 | 443 | 193 ms |
+| 20 | http | 154.26.192.123 | 10988 | 195 ms |
