@@ -1,59 +1,63 @@
 # 可用节点清单
-> 自动生成 2026-11-28 13:21
-> 多源聚合 11 个公开源，实测可用 128 个（2.7%）
+> 自动生成 2026-11-30 12:05
+> 多源聚合 11 个公开源，实测可用 792 个（16.9%）
 
 ## 各源贡献
 
 | 源 | 解析节点数 |
 |---|---|
-| ts-sf | 175 |
-| ishalumi | 168 |
+| barry-far | 8719 |
+| xingchaoet | 1756 |
+| Au1rxx | 1754 |
+| ishalumi | 1369 |
+| free18 | 353 |
+| peasoft | 305 |
+| ts-sf | 201 |
 | wanghaisheng | 141 |
-| Ruk1ng001 | 33 |
-| free-nodes | 19 |
-| free18 | 10 |
-| barry-far | 8 |
-| peasoft | 5 |
-| snakem982 | 1 |
-| Au1rxx | 0 |
-| xingchaoet | 0 |
+| snakem982 | 36 |
+| Ruk1ng001 | 29 |
+| free-nodes | 29 |
 
 ## 可用协议分布
 
 | 协议 | 数量 |
 |---|---|
-| vless | 74 |
-| http | 19 |
-| trojan | 15 |
-| shadowsocks | 12 |
-| socks | 8 |
+| vless | 578 |
+| trojan | 94 |
+| http | 40 |
+| shadowsocks | 32 |
+| vmess | 14 |
+| socks | 13 |
+| hysteria2 | 11 |
+| anytls | 7 |
+| socks5 | 3 |
 
 ## 延迟分位
 
-- 中位数: 298 ms
-- p90: 1202 ms
+- 中位数: 222 ms
+- p90: 355 ms
 
 ## 最快 20 个
 
 | # | 协议 | 服务器 | 端口 | 延迟 |
 |---|---|---|---|---|
-| 1 | vless | 172.64.159.64 | 80 | 103 ms |
-| 2 | vless | 172.64.153.235 | 8443 | 110 ms |
-| 3 | vless | 162.159.45.207 | 80 | 112 ms |
-| 4 | shadowsocks | waic.pro.main.sys-metric-report.com | 28014 | 112 ms |
-| 5 | vless | 172.64.150.43 | 2052 | 113 ms |
-| 6 | http | fan.571589.xyz | 443 | 118 ms |
-| 7 | vless | 172.64.149.54 | 443 | 132 ms |
-| 8 | vless | 104.18.32.47 | 2053 | 133 ms |
-| 9 | socks | 87.84.49.245 | 62000 | 152 ms |
-| 10 | trojan | 185.18.250.252 | 443 | 171 ms |
-| 11 | vless | 104.16.171.121 | 80 | 178 ms |
-| 12 | trojan | 104.19.229.21 | 443 | 179 ms |
-| 13 | vless | 104.16.63.239 | 80 | 188 ms |
-| 14 | http | fan.365747.xyz | 443 | 192 ms |
-| 15 | vless | 172.66.40.99 | 2083 | 192 ms |
-| 16 | vless | 104.18.16.56 | 80 | 193 ms |
-| 17 | vless | 104.18.13.149 | 443 | 193 ms |
-| 18 | vless | 104.17.72.206 | 443 | 193 ms |
-| 19 | vless | 107.172.214.195 | 443 | 193 ms |
-| 20 | http | 154.26.192.123 | 10988 | 195 ms |
+| 1 | vless | 116.213.43.43 | 11106 | 45 ms |
+| 2 | trojan | sclass-01.catcat321.com | 20103 | 47 ms |
+| 3 | socks5 | 59.11.209.162 | 1080 | 48 ms |
+| 4 | trojan | sclass-01.catcat321.com | 20172 | 49 ms |
+| 5 | anytls | mfjh645drfj1dr6j5.df6h451rh.xin | 443 | 69 ms |
+| 6 | anytls | rtifgjdr.df6h451rh.xin | 443 | 71 ms |
+| 7 | trojan | 103.133.240.115 | 443 | 72 ms |
+| 8 | shadowsocks | 3.0.148.195 | 443 | 73 ms |
+| 9 | vless | 3.0.111.82 | 10574 | 75 ms |
+| 10 | shadowsocks | waic.pro.main.sys-metric-report.com | 28014 | 75 ms |
+| 11 | vless | 3.0.111.82 | 17623 | 76 ms |
+| 12 | http | fan.571589.xyz | 443 | 76 ms |
+| 13 | vless | 3.0.111.82 | 12972 | 78 ms |
+| 14 | vless | 60.248.219.53 | 443 | 80 ms |
+| 15 | shadowsocks | 143.20.71.68 | 28014 | 81 ms |
+| 16 | vless | 59.125.69.19 | 443 | 83 ms |
+| 17 | trojan | sclass-c2.catcat321.com | 20072 | 90 ms |
+| 18 | trojan | sclass-c2.catcat321.com | 20200 | 90 ms |
+| 19 | trojan | 20.187.85.198 | 443 | 90 ms |
+| 20 | trojan | sclass-c2.catcat321.com | 20184 | 95 ms |
