@@ -1,63 +1,63 @@
 # 可用节点清单
-> 自动生成 2026-12-03 12:07
-> 多源聚合 11 个公开源，实测可用 816 个（17.5%）
+> 自动生成 2026-12-04 12:06
+> 多源聚合 11 个公开源，实测可用 756 个（16.2%）
 
 ## 各源贡献
 
 | 源 | 解析节点数 |
 |---|---|
-| barry-far | 8503 |
-| Au1rxx | 1880 |
+| barry-far | 8492 |
+| Au1rxx | 1804 |
 | xingchaoet | 1756 |
-| ishalumi | 1514 |
+| ishalumi | 1467 |
 | free18 | 401 |
-| peasoft | 343 |
+| peasoft | 298 |
 | ts-sf | 201 |
 | wanghaisheng | 141 |
-| snakem982 | 44 |
+| snakem982 | 61 |
 | Ruk1ng001 | 25 |
-| free-nodes | 16 |
+| free-nodes | 24 |
 
 ## 可用协议分布
 
 | 协议 | 数量 |
 |---|---|
-| vless | 617 |
-| trojan | 73 |
-| http | 55 |
-| shadowsocks | 27 |
-| socks5 | 14 |
+| vless | 580 |
+| trojan | 69 |
+| http | 53 |
+| shadowsocks | 18 |
 | vmess | 9 |
-| socks | 8 |
+| anytls | 7 |
 | hysteria2 | 7 |
-| anytls | 6 |
+| socks5 | 7 |
+| socks | 6 |
 
 ## 延迟分位
 
-- 中位数: 225 ms
-- p90: 365 ms
+- 中位数: 240 ms
+- p90: 428 ms
 
 ## 最快 20 个
 
 | # | 协议 | 服务器 | 端口 | 延迟 |
 |---|---|---|---|---|
-| 1 | vless | 103.238.227.211 | 21004 | 36 ms |
-| 2 | vless | 103.238.227.211 | 21001 | 38 ms |
-| 3 | vless | 103.238.227.211 | 21002 | 38 ms |
-| 4 | trojan | 83.229.121.78 | 8443 | 38 ms |
-| 5 | vless | 103.238.227.211 | 21003 | 39 ms |
-| 6 | vless | aisplay.ais.co.th | 80 | 41 ms |
-| 7 | shadowsocks | waic.pro.main.sys-metric-report.com | 28014 | 49 ms |
-| 8 | vmess | m.cnmjin.net | 16622 | 51 ms |
-| 9 | vless | 60.248.219.78 | 443 | 53 ms |
-| 10 | anytls | er8u54dh.df6h451rh.xin | 443 | 61 ms |
-| 11 | anytls | mfjh645drfj1dr6j5.df6h451rh.xin | 443 | 61 ms |
-| 12 | anytls | rtifgjdr.df6h451rh.xin | 443 | 67 ms |
-| 13 | vless | 3.0.111.82 | 17623 | 71 ms |
-| 14 | vless | 3.0.111.82 | 12972 | 73 ms |
-| 15 | vless | 60.248.219.53 | 443 | 73 ms |
-| 16 | vless | 52.221.192.245 | 443 | 73 ms |
-| 17 | vless | 3.0.111.82 | 10574 | 77 ms |
-| 18 | shadowsocks | 54.254.129.246 | 443 | 77 ms |
-| 19 | vless | 47.129.240.255 | 443 | 80 ms |
-| 20 | vless | malai02.deepfind.site | 2053 | 82 ms |
+| 1 | vmess | m.cnmjin.net | 16622 | 48 ms |
+| 2 | vless | 60.248.219.78 | 443 | 50 ms |
+| 3 | anytls | er8u54dh.df6h451rh.xin | 443 | 50 ms |
+| 4 | anytls | rtifgjdr.df6h451rh.xin | 443 | 50 ms |
+| 5 | http | twmoon1-cdn-route.couldflare-cdn.com | 1443 | 61 ms |
+| 6 | anytls | mfjh645drfj1dr6j5.df6h451rh.xin | 443 | 72 ms |
+| 7 | vless | 59.125.69.19 | 443 | 73 ms |
+| 8 | vless | 3.0.111.82 | 17623 | 73 ms |
+| 9 | vless | 59.125.69.22 | 443 | 76 ms |
+| 10 | vless | 3.0.111.82 | 12972 | 77 ms |
+| 11 | vless | 60.248.219.53 | 443 | 81 ms |
+| 12 | vless | 62.106.70.68 | 443 | 81 ms |
+| 13 | vless | 3.0.111.82 | 10574 | 82 ms |
+| 14 | trojan | ddrr2.tube-cat.com | 48425 | 84 ms |
+| 15 | trojan | ddrr1.tube-cat.com | 24977 | 85 ms |
+| 16 | trojan | sclass-c2.catcat321.com | 20034 | 87 ms |
+| 17 | anytls | sfu.gosthk.site | 57180 | 90 ms |
+| 18 | trojan | sclass-c2.catcat321.com | 20077 | 94 ms |
+| 19 | http | fan.571589.xyz | 443 | 104 ms |
+| 20 | anytls | a54ge.df6h451rh.xin | 443 | 109 ms |
