@@ -1,62 +1,62 @@
 # 可用节点清单
-> 自动生成 2026-12-11 12:05
-> 多源聚合 11 个公开源，实测可用 829 个（17.7%）
+> 自动生成 2026-12-12 12:08
+> 多源聚合 11 个公开源，实测可用 491 个（10.5%）
 
 ## 各源贡献
 
 | 源 | 解析节点数 |
 |---|---|
-| barry-far | 8824 |
-| xingchaoet | 1756 |
-| Au1rxx | 1656 |
-| ishalumi | 1267 |
-| free18 | 311 |
-| peasoft | 282 |
+| barry-far | 2580 |
+| ishalumi | 627 |
+| peasoft | 307 |
+| Au1rxx | 224 |
 | ts-sf | 201 |
+| free18 | 195 |
 | Ruk1ng001 | 172 |
 | wanghaisheng | 141 |
 | free-nodes | 61 |
-| snakem982 | 31 |
+| snakem982 | 34 |
+| xingchaoet | 0 |
 
 ## 可用协议分布
 
 | 协议 | 数量 |
 |---|---|
-| vless | 592 |
-| http | 82 |
-| trojan | 62 |
-| shadowsocks | 29 |
+| vless | 315 |
+| http | 78 |
+| trojan | 39 |
 | socks | 24 |
-| hysteria2 | 23 |
-| vmess | 12 |
-| anytls | 5 |
+| shadowsocks | 19 |
+| vmess | 8 |
+| hysteria2 | 5 |
+| anytls | 3 |
 
 ## 延迟分位
 
-- 中位数: 208 ms
-- p90: 419 ms
+- 中位数: 264 ms
+- p90: 1230 ms
 
 ## 最快 20 个
 
 | # | 协议 | 服务器 | 端口 | 延迟 |
 |---|---|---|---|---|
-| 1 | vless | aisplay.ais.co.th | 80 | 35 ms |
-| 2 | http | tw4-cdn-route.couldflare-cdn.com | 443 | 50 ms |
-| 3 | http | twmoon1-cdn-route.couldflare-cdn.com | 1443 | 50 ms |
-| 4 | vless | 177.2.187.28 | 443 | 63 ms |
-| 5 | vless | 60.248.219.53 | 443 | 64 ms |
-| 6 | trojan | zephyr-tw2.bpca2026.top | 443 | 64 ms |
-| 7 | vless | 123.111.169.70 | 8443 | 66 ms |
-| 8 | anytls | rtifgjdr.df6h451rh.xin | 443 | 67 ms |
-| 9 | vless | 43.164.132.109 | 443 | 68 ms |
-| 10 | vless | 3.0.111.82 | 10574 | 75 ms |
-| 11 | vless | 3.0.111.82 | 17623 | 75 ms |
-| 12 | vless | 47.84.59.83 | 443 | 76 ms |
-| 13 | vless | 3.0.111.82 | 12972 | 78 ms |
-| 14 | vless | 56.68.92.77 | 443 | 80 ms |
-| 15 | vless | 59.125.69.19 | 443 | 100 ms |
-| 16 | vless | 3.39.4.109 | 18967 | 101 ms |
-| 17 | vless | 3.39.4.109 | 13672 | 102 ms |
-| 18 | vless | aws-hk.nekocloud.pw | 54321 | 105 ms |
-| 19 | vless | crgwntjqdnlmyxnlggbrdnlm.jiedddym.com | 48606 | 115 ms |
-| 20 | http | fan.596189.xyz | 443 | 127 ms |
+| 1 | shadowsocks | 8.216.17.189 | 5555 | 77 ms |
+| 2 | vless | 43.164.132.109 | 443 | 84 ms |
+| 3 | vless | 172.64.155.209 | 2096 | 92 ms |
+| 4 | vless | 104.18.40.114 | 2096 | 98 ms |
+| 5 | trojan | www.wto.org | 8443 | 98 ms |
+| 6 | vmess | 104.18.37.116 | 8443 | 103 ms |
+| 7 | vless | 172.64.150.18 | 443 | 103 ms |
+| 8 | vless | 172.64.150.13 | 2083 | 104 ms |
+| 9 | vless | 172.64.229.177 | 2083 | 106 ms |
+| 10 | vless | 122.10.119.252 | 443 | 106 ms |
+| 11 | vless | 188.164.248.110 | 443 | 107 ms |
+| 12 | vless | 3.112.67.101 | 443 | 112 ms |
+| 13 | vless | 104.18.32.47 | 2053 | 112 ms |
+| 14 | vless | 172.64.149.54 | 443 | 113 ms |
+| 15 | vless | 172.64.153.235 | 8443 | 113 ms |
+| 16 | vless | 162.159.45.207 | 80 | 114 ms |
+| 17 | vless | 13.196.179.169 | 443 | 116 ms |
+| 18 | vless | 140.245.65.122 | 443 | 117 ms |
+| 19 | trojan | 104.18.32.47 | 443 | 118 ms |
+| 20 | trojan | 104.18.35.86 | 2096 | 119 ms |
