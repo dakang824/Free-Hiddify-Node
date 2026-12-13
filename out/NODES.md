@@ -1,62 +1,62 @@
 # 可用节点清单
-> 自动生成 2026-12-12 12:08
-> 多源聚合 11 个公开源，实测可用 491 个（10.5%）
+> 自动生成 2026-12-13 14:19
+> 多源聚合 11 个公开源，实测可用 465 个（9.9%）
 
 ## 各源贡献
 
 | 源 | 解析节点数 |
 |---|---|
-| barry-far | 2580 |
-| ishalumi | 627 |
-| peasoft | 307 |
-| Au1rxx | 224 |
+| barry-far | 5463 |
+| ishalumi | 1262 |
+| free18 | 301 |
+| peasoft | 287 |
 | ts-sf | 201 |
-| free18 | 195 |
-| Ruk1ng001 | 172 |
+| Ruk1ng001 | 158 |
 | wanghaisheng | 141 |
 | free-nodes | 61 |
-| snakem982 | 34 |
-| xingchaoet | 0 |
+| snakem982 | 38 |
+| Au1rxx | 13 |
+| xingchaoet | 7 |
 
 ## 可用协议分布
 
 | 协议 | 数量 |
 |---|---|
-| vless | 315 |
-| http | 78 |
-| trojan | 39 |
-| socks | 24 |
-| shadowsocks | 19 |
-| vmess | 8 |
+| vless | 300 |
+| http | 76 |
+| trojan | 38 |
+| socks | 28 |
+| shadowsocks | 12 |
 | hysteria2 | 5 |
-| anytls | 3 |
+| anytls | 4 |
+| vmess | 2 |
 
 ## 延迟分位
 
-- 中位数: 264 ms
-- p90: 1230 ms
+- 中位数: 270 ms
+- p90: 1301 ms
 
 ## 最快 20 个
 
 | # | 协议 | 服务器 | 端口 | 延迟 |
 |---|---|---|---|---|
-| 1 | shadowsocks | 8.216.17.189 | 5555 | 77 ms |
-| 2 | vless | 43.164.132.109 | 443 | 84 ms |
-| 3 | vless | 172.64.155.209 | 2096 | 92 ms |
-| 4 | vless | 104.18.40.114 | 2096 | 98 ms |
-| 5 | trojan | www.wto.org | 8443 | 98 ms |
-| 6 | vmess | 104.18.37.116 | 8443 | 103 ms |
-| 7 | vless | 172.64.150.18 | 443 | 103 ms |
-| 8 | vless | 172.64.150.13 | 2083 | 104 ms |
-| 9 | vless | 172.64.229.177 | 2083 | 106 ms |
-| 10 | vless | 122.10.119.252 | 443 | 106 ms |
-| 11 | vless | 188.164.248.110 | 443 | 107 ms |
-| 12 | vless | 3.112.67.101 | 443 | 112 ms |
-| 13 | vless | 104.18.32.47 | 2053 | 112 ms |
-| 14 | vless | 172.64.149.54 | 443 | 113 ms |
-| 15 | vless | 172.64.153.235 | 8443 | 113 ms |
-| 16 | vless | 162.159.45.207 | 80 | 114 ms |
-| 17 | vless | 13.196.179.169 | 443 | 116 ms |
-| 18 | vless | 140.245.65.122 | 443 | 117 ms |
-| 19 | trojan | 104.18.32.47 | 443 | 118 ms |
-| 20 | trojan | 104.18.35.86 | 2096 | 119 ms |
+| 1 | vless | aisplay.ais.co.th | 80 | 40 ms |
+| 2 | socks | 8.210.157.145 | 6666 | 41 ms |
+| 3 | vmess | us032019.ssgreen.org | 443 | 41 ms |
+| 4 | vless | 172.105.197.24 | 443 | 41 ms |
+| 5 | socks | 8.210.222.7 | 6666 | 42 ms |
+| 6 | vless | 139.162.91.182 | 443 | 44 ms |
+| 7 | trojan | f01.fzvip1.com | 27160 | 46 ms |
+| 8 | vless | 139.162.91.137 | 443 | 46 ms |
+| 9 | trojan | f01.fzvip1.com | 27110 | 48 ms |
+| 10 | trojan | f01.fzvip1.com | 27315 | 48 ms |
+| 11 | trojan | f01.fzvip1.com | 27300 | 49 ms |
+| 12 | trojan | f01.fzvip1.com | 27305 | 49 ms |
+| 13 | vless | 139.162.91.235 | 443 | 49 ms |
+| 14 | trojan | f01.fzvip1.com | 27100 | 51 ms |
+| 15 | trojan | f01.fzvip1.com | 27190 | 52 ms |
+| 16 | trojan | f01.fzvip1.com | 27312 | 55 ms |
+| 17 | vless | 139.162.91.209 | 443 | 65 ms |
+| 18 | anytls | er8u54dh.df6h451rh.xin | 443 | 66 ms |
+| 19 | http | twmoon1-cdn-route.couldflare-cdn.com | 1443 | 67 ms |
+| 20 | trojan | zhilegelian444.bpca2026.top | 443 | 68 ms |
